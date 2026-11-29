@@ -35,8 +35,8 @@ import telebot
 from telebot import types
 
 # ---------- CONFIG ----------
-BOT_TOKEN = "PASTE_BOTFATHER_TOKEN_HERE"
-CURRENCY = "USDT"
+BOT_TOKEN = "9148094992:AAEHBgFDZOcly2ZaN3l0dYMshf9HLzgHZzs"
+CURRENCY = "INR"
 DB_FILE = "trading_assistant.db"
 POLLING_TIMEOUT = 30
 
